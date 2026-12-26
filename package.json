@@ -1,0 +1,9 @@
+{
+  "name": "solar-hosting-capacity",
+  "version": "1.0.0",
+  "description": "How much rooftop solar an 11 kV class feeder can take: Monte Carlo hosting capacity on the IEEE 33-bus system",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node scripts/serve.js", "test": "node --test", "experiments": "node scripts/experiments.js" }
+}
