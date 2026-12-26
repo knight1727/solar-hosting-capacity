@@ -41,7 +41,7 @@ body { margin: 0; font: 10pt/1.19 "Times New Roman", Times, serif; color: #000; 
 .cover h1 { font-size: 23pt; line-height: 1.2; margin: 24mm 6mm 8mm; } .cover .s { font-size: 13pt; max-width: 135mm; line-height: 1.35; }
 .cover table { margin-top: 20mm; width: auto; font-size: 12pt; border: 0; } .cover td { text-align: left; padding: 1.5mm 5mm; border: 0; }
 .cover .n { margin-top: auto; font-size: 10.5pt; max-width: 140mm; line-height: 1.35; }
-.title, .cover h1, .cover .s { text-wrap: balance; } .title { font-size: 21pt; line-height: 1.15; text-align: center; font-weight: normal; margin: 0 0 4mm; } .auth { text-align: center; font-size: 11pt; margin: 0 0 6mm; line-height: 1.3; }
+.title, .cover h1, .cover .s { text-wrap: balance; } .cover p { text-indent: 0; } .title { font-size: 21pt; line-height: 1.15; text-align: center; font-weight: normal; margin: 0 0 4mm; } .auth { text-align: center; font-size: 11pt; margin: 0 0 6mm; line-height: 1.3; }
 .cols { column-count: 2; column-gap: 6mm; text-align: justify; hyphens: auto; }
 p { margin: 0; text-indent: 1em; orphans: 2; widows: 2; } .abs { font-weight: bold; font-size: 9pt; margin-bottom: 2mm; }
 h2 { font-size: 10pt; font-weight: normal; text-align: center; margin: 3.5mm 0 1.5mm; font-variant: small-caps; break-after: avoid; } h3 { font-size: 10pt; font-style: italic; font-weight: normal; margin: 2mm 0 .8mm; break-after: avoid; }
